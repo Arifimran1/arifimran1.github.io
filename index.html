@@ -12,15 +12,16 @@
 <meta property="og:description" content="Zoho CRM solutions, Laravel applications and API integrations. And a 3D game you can play in the browser.">
 <meta property="og:image" content="https://arifimran1.github.io/assets/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b4a45">
+<meta name="theme-color" content="#0d1b33">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="hero">
+  <canvas class="particles" aria-hidden="true"></canvas>
   <nav class="wrap bar" aria-label="Main">
     <a class="name" href="#top" id="top">Imran Arif</a>
     <div class="links">
@@ -42,7 +43,6 @@
     <div class="portrait"><img src="assets/imran-arif.webp" width="600" height="600" alt="Portrait of Imran Arif in a dark suit and red tie"></div>
   </div>
 </header>
-<div class="trim" aria-hidden="true"></div>
 
 <main id="main">
 
@@ -132,7 +132,7 @@ shown = amount.toString("$ #,##0.00");</code></pre>
 </main>
 
 <footer id="contact">
-  <div class="trim flip" aria-hidden="true"></div>
+  <canvas class="particles" aria-hidden="true"></canvas>
   <div class="wrap foot">
     <h2>Have two systems that should talk to each other?</h2>
     <p><a class="mail" href="mailto:arifimran.cse@gmail.com">arifimran.cse@gmail.com</a></p>
@@ -155,5 +155,6 @@ amount.addEventListener('input', () => {
   shown.textContent = valid ? '$ ' + Number(text).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : 'nothing yet. Type digits, such as 1250.5';
 });
 </script>
+<script src="particles.js?v=2"></script>
 </body>
 </html>
